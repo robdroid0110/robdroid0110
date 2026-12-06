@@ -1,9 +1,9 @@
 {
-  "activity_days": 4,
+  "activity_days": 5,
   "feed_status": "sampled",
-  "lunar_phase": 0.88532,
+  "lunar_phase": 0.89378,
   "push_count": 4,
-  "sample_size": 14,
-  "sampled_at": "2026-12-06T01:25:24Z",
-  "seed": 942548
+  "sample_size": 15,
+  "sampled_at": "2026-12-06T07:25:06Z",
+  "seed": 453397
 }

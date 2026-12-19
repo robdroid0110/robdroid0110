@@ -32,7 +32,7 @@ Not a photograph. Not a hosted animation. A running experiment: **move, perturb,
 
 ```text
 ┌─ /PROC/0110 ────────────────┐
-│ UTC      2026-12-19 12:04Z│
+│ UTC      2026-12-19 17:03Z│
 │ SOURCE   SAMPLED          │
 │ EVENTS   14               │
 │ PUSHES   5                │

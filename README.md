@@ -32,11 +32,11 @@ Not a photograph. Not a hosted animation. A running experiment: **move, perturb,
 
 ```text
 ┌─ /PROC/0110 ────────────────┐
-│ UTC      2026-12-20 12:14Z│
+│ UTC      2026-12-20 17:21Z│
 │ SOURCE   SAMPLED          │
 │ EVENTS   11               │
 │ PUSHES   3                │
-│ LUNAR    37% (estimate)   │
+│ LUNAR    38% (estimate)   │
 └────────────────────────────┘
 
  INTERFERENCE FIELD / SYNTHETIC
